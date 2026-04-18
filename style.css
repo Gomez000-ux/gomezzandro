@@ -1,0 +1,286 @@
+/* GLOBAL*/
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: url("background.jpeg") center/cover fixed;
+    color: #fff;
+}
+
+/* dark overlay */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: -1;
+}
+
+/*  NAVBAR*/
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgba(0, 0, 0, 0.85);
+    border-bottom: 3px solid red;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav h2 {
+    color: #FFD700;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: red;
+}
+
+/* SECTIONS*/
+section {
+    padding: 60px 20px;
+}
+
+/* HEADINGS*/
+h1, h2, h3 {
+    color: #FFD700;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+/* BUTTONS*/
+button {
+    background: red;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #FFD700;
+    color: black;
+}
+
+ 
+/*HOME SECTION*/
+#home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* CENTER CONTENT */
+.home-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+/* PROFILE PIC TOP */
+.profile-pic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid red;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.6);
+    margin-bottom: 10px;
+}
+
+/* TEXT */
+.name {
+    font-size: 50px;
+    color: #FFD700;
+    margin: 0;
+}
+
+.tagline {
+    color: red;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 5px 0 15px;
+}
+
+/* BUTTON */
+#home button {
+    margin-top: 10px;
+}
+
+/*resume*/
+.project,
+.resume-box,
+#about,
+#contact {
+    background: rgba(0, 0, 0, 0.75);
+    border: 1px solid rgba(255, 0, 0, 0.4);
+    border-radius: 20px;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 900px;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.2);
+    backdrop-filter: blur(8px);
+    transition: 0.3s;
+}
+
+.project:hover,
+.resume-box:hover {
+    transform: translateY(-5px);
+}
+
+/*PROJECT IMAGE*/
+.project-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 10px auto;
+    border: 3px solid red;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+}
+
+.project-img:hover {
+    transform: scale(1.05);
+}
+
+/* SKILLS*/
+#skills {
+    text-align: center;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.skill {
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.skill.html { background: #e44d26; }
+.skill.css { background: #264de4; }
+.skill.js { background: #f7df1e; color: black; }
+.skill.db { background: #00c853; }
+
+.skill:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px red;
+}
+
+/*  RESUME LIST*/
+.resume-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.resume-box li {
+    background: rgba(255, 255, 255, 0.05);
+    margin: 10px 0;
+    padding: 12px;
+    border-left: 3px solid #FFD700;
+    transition: 0.3s;
+}
+
+.resume-box li:hover {
+    transform: translateX(5px);
+    background: rgba(255, 0, 0, 0.2);
+    border-left: 3px solid red;
+}
+
+/* INPUTS*/
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    background: black;
+    color: white;
+    border: 1px solid #333;
+}
+
+/*  RESPONSIVE*/
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home-text {
+        align-items: center;
+    }
+}
+
+/*CONTACT SECTION*/
+#contact {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* CONTACT BUTTON STYLE */
+.contact-item {
+    padding: 15px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s ease;
+    border: 2px solid transparent;
+}
+
+/* FACEBOOK */
+.contact-item.fb {
+    background: #1877F2;
+}
+
+/* INSTAGRAM */
+.contact-item.ig {
+    background: linear-gradient(45deg, #feda75, #d62976, #4f5bd5);
+}
+
+/* GMAIL */
+.contact-item.gm {
+    background: #D44638;
+}
+
+/* HOVER EFFECT */
+.contact-item:hover {
+    transform: scale(1.1);
+    border: 2px solid #FFD700;
+    box-shadow: 0 0 15px rgba(255,0,0,0.5);
+}

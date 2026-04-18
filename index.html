@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <h2>My Portfolio</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+
+    <div class="home-container">
+
+        <!-- PROFILE PIC TOP -->
+        <img src="profile.jpg" class="profile-pic" alt="Profile Picture">
+
+        <!-- TEXT -->
+        <h1>Welcome!</h1>
+        <h1 class="name">I am Zandro Gomez</h1>
+        <p class="tagline">I Am Absolutely Nothing</p>
+
+        <button onclick="showMessage()">Click Me</button>
+
+    </div>
+
+</section>
+
+<!-- ABOUT / PROJECT SECTION -->
+<section id="projects">
+    <h2>About Me</h2>
+
+    <div class="project">
+        <img src="Marlon Wayans.jpeg" class="project-img">
+
+        <p>
+            I am currently a college student taking up a Bachelor of Science in Information Technology (BSIT). 
+            I am still learning and continuously exploring different areas in technology to improve my skills. 
+            I am motivated to grow, gain experience, and develop my abilities in programming and web development.
+        </p>
+
+        <button onclick="toggleProject()">View More</button>
+        <p id="moreInfo" style="display:none;">CHARAN! there's no more</p>
+    </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume">
+    <h2>Resume</h2>
+
+    <div class="resume-box">
+        <h3>Objective</h3>
+        <p>
+            To continuously learn and grow by exploring different ways of understanding tasks and solving problems.
+        </p>
+    </div>
+
+    <div class="resume-box">
+        <h3>Personal Data</h3>
+        <ul>
+            <li><strong>Date of Birth:</strong> September 24, 2000</li>
+            <li><strong>Age:</strong> 25</li>
+            <li><strong>Nationality:</strong> Filipino</li>
+            <li><strong>Occupation:</strong> N/A</li>
+            <li><strong>Place of Birth:</strong> Nasugbu, Batangas</li>
+            <li><strong>Sex:</strong> Male</li>
+            <li><strong>Mother:</strong> Carmen Gomez</li>
+            <li><strong>Father:</strong> Zosimo Gomez</li>
+            <li><strong>Languages:</strong> Tagalog, English</li>
+        </ul>
+    </div>
+
+    <div class="resume-box">
+        <h3>Educational Background</h3>
+        <ul>
+            <li>Dr. Crisogono B. Ermita Sr. High School</li>
+            <li>Pantalan Senior High School</li>
+        </ul>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+        <span class="skill html">HTML</span>
+        <span class="skill css">CSS</span>
+        <span class="skill js">JavaScript</span>
+        <span class="skill db">Database</span>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <div class="contact-container">
+
+        <a href="https://facebook.com/" target="_blank" class="contact-item fb">
+            Facebook
+        </a>
+
+        <a href="https://instagram.com/" target="_blank" class="contact-item ig">
+            Instagram
+        </a>
+
+        <a href="mailto:yourgmail@gmail.com" class="contact-item gm">
+            Gmail
+        </a>
+
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
